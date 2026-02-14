@@ -1,0 +1,45 @@
+{
+  "name": "claude-max-openai-proxy",
+  "version": "1.0.0",
+  "description": "Use your Claude Max/Pro subscription as an OpenAI-compatible API — with full tool support via the official Claude Agent SDK",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "claude-max-openai-proxy": "server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-max",
+    "claude-pro",
+    "openai",
+    "openai-compatible",
+    "proxy",
+    "api",
+    "anthropic",
+    "claude-agent-sdk",
+    "tool-calling",
+    "llm",
+    "ai"
+  ],
+  "author": "0x0ndra",
+  "license": "MIT",
+  "homepage": "https://github.com/0x0ndra/claude-max-openai-proxy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0x0ndra/claude-max-openai-proxy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/0x0ndra/claude-max-openai-proxy/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/claude-code": ">=2.1.0",
+    "@anthropic-ai/claude-agent-sdk": ">=0.2.0"
+  }
+}
